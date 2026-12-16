@@ -1,7 +1,8 @@
 // Fontes dos dados (consultadas em dez/2026):
 // - Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Baltimore Office Park, sala 1402, Bom Fim), telefone,
 //   horários (segunda a quarta, 9h às 19h), banheiro acessível, cartões e pagamento por aproximação, recomendação de
-//   marcar hora, nota 5,0 (1 avaliação), o depoimento e a foto no consultório usada no topo.
+//   marcar hora, nota 5,0 (1 avaliação) e o depoimento.
+// - Foto do topo: enviada pelo estúdio.
 // - Instagram @nutribiazanetti ("Beatriz Zanetti"): "Nutricionista formada pela UFCSPA", contato (51) 99632-0065,
 //   e-mail nutribeazanetti@gmail.com e "Atendimento em consultório, online e na clínica Zelo". O 🌿 da bio inspirou
 //   a paleta em verde-eucalipto.
@@ -71,7 +72,7 @@ export const site = {
     hero: "Nutricionista Bia Zanetti, de jaleco branco da UFCSPA, sentada à mesa do consultório, sorrindo",
   },
   assets: {
-    // Foto do topo (960×845, em .webp), do perfil no Google. Se ficar vazio, aparece o monograma "BZ".
+    // Foto do topo (960×845, em .webp), enviada pelo estúdio. Se ficar vazio, aparece o monograma "BZ".
     hero: "/assets/images/hero-bia-zanetti.webp",
     favicon: "/assets/images/favicon-bia-zanetti.webp",
     whatsapp: "/assets/images/whatsapp.webp",

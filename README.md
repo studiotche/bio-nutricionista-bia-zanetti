@@ -24,7 +24,7 @@ Todos os textos passam no contraste AA (4,5:1).
 
 Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
-- Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Av. Osvaldo Aranha, 1022, sala 1402, Baltimore Office Park, Bom Fim), telefone, horários (segunda a quarta, 9h às 19h), acessibilidade, formas de pagamento, nota 5,0 com 1 avaliação, o depoimento e a foto do topo.
+- Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Av. Osvaldo Aranha, 1022, sala 1402, Baltimore Office Park, Bom Fim), telefone, horários (segunda a quarta, 9h às 19h), acessibilidade, formas de pagamento, nota 5,0 com 1 avaliação e o depoimento.
 - Instagram [@nutribiazanetti](https://www.instagram.com/nutribiazanetti/): "Nutricionista formada pela UFCSPA", WhatsApp (51) 99632-0065, e-mail nutribeazanetti@gmail.com e "Atendimento em consultório, online e na clínica Zelo".
 
 ## Imagens que mudam por cliente
@@ -33,7 +33,7 @@ Em `public/assets/images/`:
 
 | Imagem | Arquivo | Tamanho |
 | --- | --- | --- |
-| Foto do topo (no consultório, de jaleco) | `hero-bia-zanetti.webp` | 960×845 |
+| Foto do topo (no consultório, de jaleco), enviada pelo estúdio | `hero-bia-zanetti.webp` | 960×845 |
 | Prévia de link (Open Graph) | `og-bia-zanetti.webp` | 1200×630 |
 | Favicon (monograma "BZ") | `favicon-bia-zanetti.webp` | 192×192 |
 | Folhas do fundo (máscara) | `folhas-esquerda/direita-bia-zanetti.webp`, `folha-bia-zanetti.webp` | — |
