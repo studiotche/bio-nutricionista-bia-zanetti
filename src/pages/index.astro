@@ -246,7 +246,10 @@ const jsonLd = {
             </h3>
             <ul>
               {healthPlans.map((plan) => (
-                <li>{plan}</li>
+                <li>
+                  {plan.logo && <img src={asset(plan.logo)} alt="" height="28" loading="lazy" />}
+                  {plan.name}
+                </li>
               ))}
             </ul>
             <p>Confirme a cobertura do seu plano pelo WhatsApp.</p>

@@ -126,7 +126,11 @@ export const specialties = [
 ] as const;
 
 // Planos de saúde atendidos, na ordem em que aparecem. Com a lista vazia, o cartão some da página.
-export const healthPlans: string[] = ["SulAmérica", "CAF RBS"];
+// `logo` é o arquivo oficial em public/assets/images/ (vazio: aparece só o nome).
+export const healthPlans: { name: string; logo: string }[] = [
+  { name: "SulAmérica", logo: "" },
+  { name: "CAF RBS", logo: "" },
+];
 
 // Depoimento copiado da avaliação do perfil no Google (a única publicada até agora).
 export const testimonials = [
