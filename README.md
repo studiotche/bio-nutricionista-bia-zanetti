@@ -1,6 +1,6 @@
 # Nutricionista Bia Zanetti — Página de Bio
 
-Página de links (bio do Instagram) estática, pensada para o celular, da **Beatriz (Bia) Zanetti**, nutricionista formada pela UFCSPA, com consultório no Bom Fim, em Porto Alegre/RS, e atendimento online. A página tem foto, nome e botões (WhatsApp, consulta online, rota, Instagram, e-mail e avaliações do Google), seguidos de áreas de atuação, planos de saúde, Sobre, depoimento, endereço com mapa e dúvidas frequentes. Tem dados estruturados (Schema.org) e prévia de link própria.
+Página de links (bio do Instagram) estática, pensada para o celular, da **Beatriz (Bia) Zanetti**, nutricionista formada pela UFCSPA, com consultório no Bom Fim, em Porto Alegre/RS, e atendimento online. A página tem foto, nome e botões (WhatsApp, consulta online, rota, Instagram e e-mail), seguidos de áreas de atuação, planos de saúde, Sobre, depoimento, endereço com mapa e dúvidas frequentes. Tem dados estruturados (Schema.org) e prévia de link própria.
 
 Base: a bio da Sandra Fagundes ([studiotche/bio-nutricionista-sandra-fagundes](https://github.com/studiotche/bio-nutricionista-sandra-fagundes)), já com as melhorias da bio da Luanda Conrado: carrossel de depoimentos, fundo de folhas nas seções, cartões com o ícone na frente do título, títulos centralizados e fontes com `font-display: swap`. Com um só depoimento, o carrossel mostra o cartão centralizado e esconde setas e bolinhas.
 

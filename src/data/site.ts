@@ -101,7 +101,6 @@ export const links: {
   { icon: "pin", label: "Como chegar", href: site.directionsUrl, tone: "mint" },
   { icon: "instagram", label: "Instagram", href: site.instagram, tone: "mint" },
   { icon: "mail", label: "E-mail", href: site.email ? `mailto:${site.email}` : "", tone: "mint" },
-  { icon: "google", label: "Avaliações no Google", href: site.googleProfile, tone: "mint" },
 ];
 
 // TODO: conferir as áreas de atuação com a profissional (texto base de nutrição clínica).
