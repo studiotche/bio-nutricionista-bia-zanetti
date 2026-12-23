@@ -1,6 +1,6 @@
 # Nutricionista Bia Zanetti — Página de Bio
 
-Página de links (bio do Instagram) estática, pensada para o celular, da **Beatriz (Bia) Zanetti**, nutricionista formada pela UFCSPA, com consultório no Bom Fim, em Porto Alegre/RS, atendimento online e na Clínica Zelo. A página tem foto, nome e botões (WhatsApp, consulta online, rota, Instagram, e-mail e avaliações do Google), seguidos de áreas de atuação, Sobre, depoimento, endereço com mapa e dúvidas frequentes. Tem dados estruturados (Schema.org) e prévia de link própria.
+Página de links (bio do Instagram) estática, pensada para o celular, da **Beatriz (Bia) Zanetti**, nutricionista formada pela UFCSPA, com consultório no Bom Fim, em Porto Alegre/RS, e atendimento online. A página tem foto, nome e botões (WhatsApp, consulta online, rota, Instagram, e-mail e avaliações do Google), seguidos de áreas de atuação, planos de saúde, Sobre, depoimento, endereço com mapa e dúvidas frequentes. Tem dados estruturados (Schema.org) e prévia de link própria.
 
 Base: a bio da Sandra Fagundes ([studiotche/bio-nutricionista-sandra-fagundes](https://github.com/studiotche/bio-nutricionista-sandra-fagundes)), já com as melhorias da bio da Luanda Conrado: carrossel de depoimentos, fundo de folhas nas seções, cartões com o ícone na frente do título, títulos centralizados e fontes com `font-display: swap`. Com um só depoimento, o carrossel mostra o cartão centralizado e esconde setas e bolinhas.
 
@@ -25,7 +25,8 @@ Todos os textos passam no contraste AA (4,5:1).
 Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
 - Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Av. Osvaldo Aranha, 1022, sala 1402, Baltimore Office Park, Bom Fim), telefone, horários (segunda a quarta, 9h às 19h), acessibilidade, formas de pagamento, nota 5,0 com 1 avaliação e o depoimento.
-- Instagram [@nutribiazanetti](https://www.instagram.com/nutribiazanetti/): "Nutricionista formada pela UFCSPA", WhatsApp (51) 99632-0065, e-mail nutribeazanetti@gmail.com e "Atendimento em consultório, online e na clínica Zelo".
+- Instagram [@nutribiazanetti](https://www.instagram.com/nutribiazanetti/): "Nutricionista formada pela UFCSPA", WhatsApp (51) 99632-0065, e-mail nutribeazanetti@gmail.com e atendimento em consultório e online.
+- Informado pela profissional (dez/2026): planos de saúde SulAmérica e CAF RBS.
 
 ## Imagens que mudam por cliente
 
@@ -42,7 +43,6 @@ Em `public/assets/images/`:
 
 - **CRN-2:** não aparece no Google nem no Instagram (campo `crn` vazio).
 - **Áreas de atuação:** os textos são uma base de nutrição clínica; confirmar as especialidades com ela.
-- **Clínica Zelo:** endereço e dias de atendimento lá.
 - **E-mail:** o Instagram traz "nutribeazanetti@gmail.com" (com "bea"); confirmar a grafia.
 
 ## Desenvolvimento

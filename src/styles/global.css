@@ -702,6 +702,49 @@ h2 {
   border: 0;
 }
 
+/* ---------- Planos de saúde ---------- */
+
+.health-plans {
+  margin-top: 14px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  text-align: center;
+}
+
+.health-plans h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1.15;
+}
+
+.health-plans ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 14px 0 12px;
+  padding: 0;
+}
+
+.health-plans li {
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--terracotta-deep);
+  font-weight: 600;
+}
+
+.health-plans p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .92rem;
+}
+
 /* ---------- Dúvidas ---------- */
 
 .faq-list {

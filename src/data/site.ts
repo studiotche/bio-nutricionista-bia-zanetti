@@ -4,8 +4,9 @@
 //   marcar hora, nota 5,0 (1 avaliação) e o depoimento.
 // - Foto do topo: enviada pelo estúdio.
 // - Instagram @nutribiazanetti ("Beatriz Zanetti"): "Nutricionista formada pela UFCSPA", contato (51) 99632-0065,
-//   e-mail nutribeazanetti@gmail.com e "Atendimento em consultório, online e na clínica Zelo". O 🌿 da bio inspirou
+//   e-mail nutribeazanetti@gmail.com e atendimento em consultório e online. O 🌿 da bio inspirou
 //   a paleta em verde-eucalipto.
+// - Planos de saúde (SulAmérica e CAF RBS): informados pela profissional em dez/2026.
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Bia+Zanetti/@-30.0346111,-51.2119431,17z/data=!4m6!3m5!1s0x95197958a322e3dd:0x5dadc7e303339a94!8m2!3d-30.0346111!4d-51.2119431!16s%2Fg%2F11nxcqcvkd";
@@ -49,7 +50,7 @@ export const site = {
   seo: {
     title: "Bia Zanetti | Nutricionista em Porto Alegre · Agendamento e links",
     description:
-      "Links da nutricionista Bia Zanetti, formada pela UFCSPA: consultório no Bom Fim, em Porto Alegre, atendimento online e na Clínica Zelo. Agende pelo WhatsApp.",
+      "Links da nutricionista Bia Zanetti, formada pela UFCSPA: consultório no Bom Fim, em Porto Alegre, e atendimento online. Atende SulAmérica e CAF RBS. Agende pelo WhatsApp.",
     url: "https://studiotche.github.io/bio-nutricionista-bia-zanetti/",
     ogImage: "/assets/images/og-bia-zanetti.webp",
   },
@@ -62,7 +63,7 @@ export const site = {
     title: "Alimentação que cuida de você, no seu ritmo",
     titleHighlight: "no seu ritmo",
     paragraphs: [
-      "Sou a Beatriz Zanetti, nutricionista formada pela UFCSPA. Atendo no meu consultório no Bom Fim, em Porto Alegre, na Clínica Zelo e também online.",
+      "Sou a Beatriz Zanetti, nutricionista formada pela UFCSPA. Atendo no meu consultório no Bom Fim, em Porto Alegre, e também online.",
       "Cada acompanhamento começa por entender a sua rotina, o seu histórico e os seus exames. A partir daí, monto um plano alimentar possível de seguir, com retornos para ajustar o que for preciso.",
     ],
     monogram: "BZ",
@@ -121,9 +122,12 @@ export const specialties = [
     icon: "/assets/images/pagina.svg",
     title: "Presencial",
     titleHighlight: "ou online",
-    text: "Consultas no Bom Fim, na Clínica Zelo ou por vídeo, com retornos para ajustar o plano e acompanhar cada resultado.",
+    text: "Consultas no Bom Fim ou por vídeo, com retornos para ajustar o plano e acompanhar cada resultado.",
   },
 ] as const;
+
+// Planos de saúde atendidos, na ordem em que aparecem. Com a lista vazia, o cartão some da página.
+export const healthPlans: string[] = ["SulAmérica", "CAF RBS"];
 
 // Depoimento copiado da avaliação do perfil no Google (a única publicada até agora).
 export const testimonials = [
@@ -138,7 +142,7 @@ export const locations = [
     city: "Porto Alegre",
     address: "Av. Osvaldo Aranha, 1022 · Sala\u00a01402",
     district: "Baltimore Office Park · Bom Fim · Porto Alegre/RS · CEP\u00a090035\u2011191",
-    note: "Também atende online e na Clínica Zelo",
+    note: "Também atende online",
     type: "Presencial · Hora marcada",
   },
 ] as const;
@@ -154,11 +158,15 @@ export const faqs = [
   ],
   [
     "A Bia atende online?",
-    "Sim. Além do consultório no Bom Fim, há consultas online e atendimento na Clínica Zelo. Chame no WhatsApp para saber como funciona.",
+    "Sim. Além do consultório no Bom Fim, há consultas online. Chame no WhatsApp para saber como funciona.",
   ],
   [
     "Quais são os horários de atendimento?",
     "No consultório, de segunda a quarta, das 9h às 19h.",
+  ],
+  [
+    "A Bia atende por plano de saúde?",
+    "Sim, pelos planos SulAmérica e CAF RBS. Chame no WhatsApp para confirmar a cobertura antes de agendar.",
   ],
   [
     "Quais formas de pagamento são aceitas?",

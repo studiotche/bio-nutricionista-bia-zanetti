@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {
   faqs,
+  healthPlans,
   links,
   locations,
   site,
@@ -237,6 +238,21 @@ const jsonLd = {
           ))
         }
       </div>
+      {
+        healthPlans.length > 0 && (
+          <div class="health-plans" id="planos">
+            <h3>
+              Planos <span class="highlight">de saúde</span>
+            </h3>
+            <ul>
+              {healthPlans.map((plan) => (
+                <li>{plan}</li>
+              ))}
+            </ul>
+            <p>Confirme a cobertura do seu plano pelo WhatsApp.</p>
+          </div>
+        )
+      }
     </section>
 
     <section class="about-section" id="sobre">
