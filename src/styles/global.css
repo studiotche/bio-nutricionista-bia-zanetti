@@ -733,13 +733,6 @@ h2 {
   padding: 0;
 }
 
-.health-plans li img {
-  width: auto;
-  height: 28px;
-  max-width: 90px;
-  object-fit: contain;
-}
-
 .health-plans li {
   display: inline-flex;
   align-items: center;
@@ -749,6 +742,40 @@ h2 {
   background: var(--mint);
   color: var(--terracotta-deep);
   font-weight: 600;
+}
+
+/* Com logo: etiqueta branca, para manter as cores originais da marca. */
+.health-plans li.has-logo {
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 300px;
+  min-height: 76px;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+}
+
+.health-plans li img {
+  display: block;
+  width: auto;
+  height: auto;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 190px;
+  max-height: 48px;
+  object-fit: contain;
+}
+
+.health-plans li img + span {
+  padding-left: 14px;
+  border-left: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.health-plans li:has(img + span) img {
+  max-width: 130px;
 }
 
 .health-plans p {

@@ -37,6 +37,7 @@ Em `public/assets/images/`:
 | Foto do topo (no consultório, de jaleco), enviada pelo estúdio | `hero-bia-zanetti.webp` | 960×845 |
 | Prévia de link (Open Graph) | `og-bia-zanetti.webp` | 1200×630 |
 | Favicon (monograma "BZ") | `favicon-bia-zanetti.webp` | 192×192 |
+| Logos dos planos de saúde (arquivos oficiais) | `plano-sulamerica.webp`, `plano-caf-rbs.webp` | — |
 | Folhas do fundo (máscara) | `folhas-esquerda/direita-bia-zanetti.webp`, `folha-bia-zanetti.webp` | — |
 
 ## Pendências

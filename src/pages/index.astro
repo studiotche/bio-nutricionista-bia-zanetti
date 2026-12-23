@@ -246,9 +246,11 @@ const jsonLd = {
             </h3>
             <ul>
               {healthPlans.map((plan) => (
-                <li>
-                  {plan.logo && <img src={asset(plan.logo)} alt="" height="28" loading="lazy" />}
-                  {plan.name}
+                <li class:list={{ "has-logo": plan.logo }}>
+                  {plan.logo && (
+                    <img src={asset(plan.logo)} alt={plan.logoOnly ? plan.name : ""} loading="lazy" />
+                  )}
+                  {!(plan.logo && plan.logoOnly) && <span>{plan.name}</span>}
                 </li>
               ))}
             </ul>

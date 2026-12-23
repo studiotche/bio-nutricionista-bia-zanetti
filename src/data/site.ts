@@ -127,9 +127,10 @@ export const specialties = [
 
 // Planos de saúde atendidos, na ordem em que aparecem. Com a lista vazia, o cartão some da página.
 // `logo` é o arquivo oficial em public/assets/images/ (vazio: aparece só o nome).
-export const healthPlans: { name: string; logo: string }[] = [
-  { name: "SulAmérica", logo: "" },
-  { name: "CAF RBS", logo: "" },
+// `logoOnly`: o logo já traz o nome completo, então o texto ao lado não se repete.
+export const healthPlans: { name: string; logo: string; logoOnly?: boolean }[] = [
+  { name: "SulAmérica", logo: "/assets/images/plano-sulamerica.webp", logoOnly: true },
+  { name: "CAF RBS", logo: "/assets/images/plano-caf-rbs.webp" },
 ];
 
 // Depoimento copiado da avaliação do perfil no Google (a única publicada até agora).
