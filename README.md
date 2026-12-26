@@ -24,9 +24,10 @@ Todos os textos passam no contraste AA (4,5:1).
 
 Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
-- Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Av. Osvaldo Aranha, 1022, sala 1402, Baltimore Office Park, Bom Fim), telefone, horários (segunda a quarta, 9h às 19h), acessibilidade, formas de pagamento, nota 5,0 com 1 avaliação e o depoimento.
+- Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Av. Osvaldo Aranha, 1022, sala 1402, Baltimore Office Park, Bom Fim), telefone, acessibilidade, formas de pagamento, nota 5,0 com 1 avaliação e o depoimento.
 - Instagram [@nutribiazanetti](https://www.instagram.com/nutribiazanetti/): "Nutricionista formada pela UFCSPA", WhatsApp (51) 99632-0065, e-mail nutribeazanetti@gmail.com e atendimento em consultório e online.
 - Informado pela profissional (dez/2026): planos de saúde SulAmérica e CAF RBS.
+- Informado pelo estúdio (dez/2026): horários (segunda a sexta, 8h15 às 12h).
 
 ## Imagens que mudam por cliente
 

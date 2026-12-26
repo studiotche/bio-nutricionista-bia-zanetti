@@ -1,12 +1,13 @@
 // Fontes dos dados (consultadas em dez/2026):
 // - Perfil no Google ("Nutricionista Bia Zanetti"): endereço (Baltimore Office Park, sala 1402, Bom Fim), telefone,
-//   horários (segunda a quarta, 9h às 19h), banheiro acessível, cartões e pagamento por aproximação, recomendação de
+//   banheiro acessível, cartões e pagamento por aproximação, recomendação de
 //   marcar hora, nota 5,0 (1 avaliação) e o depoimento.
 // - Foto do topo: enviada pelo estúdio.
 // - Instagram @nutribiazanetti ("Beatriz Zanetti"): "Nutricionista formada pela UFCSPA", contato (51) 99632-0065,
 //   e-mail nutribeazanetti@gmail.com e atendimento em consultório e online. O 🌿 da bio inspirou
 //   a paleta em verde-eucalipto.
 // - Planos de saúde (SulAmérica e CAF RBS): informados pela profissional em dez/2026.
+// - Horários (segunda a sexta, 8h15 às 12h): informados pelo estúdio em dez/2026.
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Bia+Zanetti/@-30.0346111,-51.2119431,17z/data=!4m6!3m5!1s0x95197958a322e3dd:0x5dadc7e303339a94!8m2!3d-30.0346111!4d-51.2119431!16s%2Fg%2F11nxcqcvkd";
@@ -30,7 +31,7 @@ export const site = {
   instagram: "https://www.instagram.com/nutribiazanetti/",
   facebook: "",
   doctoralia: "",
-  hours: [{ days: "Segunda a quarta", time: "Das 9h às 19h" }],
+  hours: [{ days: "Segunda a sexta", time: "Das 8h15 ao meio-dia" }],
   googleProfile,
   googleRating: {
     score: "5,0",
@@ -166,7 +167,7 @@ export const faqs = [
   ],
   [
     "Quais são os horários de atendimento?",
-    "No consultório, de segunda a quarta, das 9h às 19h.",
+    "No consultório, de segunda a sexta, das 8h15 ao meio-dia.",
   ],
   [
     "A Bia atende por plano de saúde?",
